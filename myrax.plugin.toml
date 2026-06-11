@@ -1,0 +1,19 @@
+id = "marzban"
+name = "Marzban"
+version = "0.1.0"
+myrax = ">=0.1.0"
+
+[ui]
+mode = "native"
+entry = "web/plugin.js"
+styles = ["web/plugin.css"]
+
+[runtime]
+enabled = true
+command = "/usr/bin/env"
+args = ["node", "runtime/server.js"]
+transport = "tcp"
+port = 0
+
+[access]
+level = "trusted"
